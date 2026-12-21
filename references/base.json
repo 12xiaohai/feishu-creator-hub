@@ -1,0 +1,1522 @@
+{
+  "tables": [
+    {
+      "name": "T01 AI工具库",
+      "fields": [
+        {
+          "name": "工具名称",
+          "type": "text"
+        },
+        {
+          "name": "工具分类",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "AI聊天"
+            },
+            {
+              "name": "AI搜索"
+            },
+            {
+              "name": "AI编程"
+            },
+            {
+              "name": "AI绘画"
+            },
+            {
+              "name": "AI视频"
+            },
+            {
+              "name": "AI音乐"
+            },
+            {
+              "name": "AI办公"
+            },
+            {
+              "name": "AI科研"
+            },
+            {
+              "name": "AI自动化"
+            },
+            {
+              "name": "AI建站"
+            },
+            {
+              "name": "AI智能硬件"
+            }
+          ]
+        },
+        {
+          "name": "官网",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "核心功能",
+          "type": "text"
+        },
+        {
+          "name": "收费模式",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "免费"
+            },
+            {
+              "name": "订阅"
+            },
+            {
+              "name": "API"
+            },
+            {
+              "name": "买断"
+            },
+            {
+              "name": "混合"
+            }
+          ]
+        },
+        {
+          "name": "使用成本",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 2
+          }
+        },
+        {
+          "name": "使用体验",
+          "type": "text"
+        },
+        {
+          "name": "推荐指数",
+          "type": "number",
+          "style": {
+            "type": "rating",
+            "icon": "star",
+            "min": 1,
+            "max": 5
+          }
+        },
+        {
+          "name": "是否实测",
+          "type": "checkbox"
+        },
+        {
+          "name": "是否值得做选题",
+          "type": "checkbox"
+        },
+        {
+          "name": "是否有推广计划",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "有"
+            },
+            {
+              "name": "无"
+            },
+            {
+              "name": "待确认"
+            }
+          ]
+        },
+        {
+          "name": "更新时间",
+          "type": "datetime"
+        }
+      ]
+    },
+    {
+      "name": "T02 对标博主库",
+      "fields": [
+        {
+          "name": "博主名称",
+          "type": "text"
+        },
+        {
+          "name": "所属平台",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "小红书"
+            },
+            {
+              "name": "抖音"
+            },
+            {
+              "name": "B站"
+            },
+            {
+              "name": "公众号"
+            },
+            {
+              "name": "视频号"
+            },
+            {
+              "name": "知乎"
+            },
+            {
+              "name": "YouTube"
+            },
+            {
+              "name": "X"
+            },
+            {
+              "name": "TikTok"
+            },
+            {
+              "name": "其他"
+            }
+          ]
+        },
+        {
+          "name": "账号主页",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "主页截图",
+          "type": "attachment"
+        },
+        {
+          "name": "粉丝数量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "获赞与收藏",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "数据采集日期",
+          "type": "datetime"
+        },
+        {
+          "name": "所属赛道",
+          "type": "select",
+          "multiple": true,
+          "options": [
+            {
+              "name": "AI工具"
+            },
+            {
+              "name": "AI科普"
+            },
+            {
+              "name": "个人IP"
+            },
+            {
+              "name": "AI创业"
+            },
+            {
+              "name": "AI娱乐"
+            },
+            {
+              "name": "海外"
+            }
+          ]
+        },
+        {
+          "name": "账号定位",
+          "type": "text"
+        },
+        {
+          "name": "个人简介",
+          "type": "text"
+        },
+        {
+          "name": "是否真人出镜",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "是"
+            },
+            {
+              "name": "否"
+            },
+            {
+              "name": "部分"
+            }
+          ]
+        },
+        {
+          "name": "内容形式",
+          "type": "select",
+          "multiple": true,
+          "options": [
+            {
+              "name": "图文"
+            },
+            {
+              "name": "短视频"
+            },
+            {
+              "name": "长视频"
+            },
+            {
+              "name": "直播"
+            },
+            {
+              "name": "文章"
+            }
+          ]
+        },
+        {
+          "name": "更新频率",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "日更"
+            },
+            {
+              "name": "周更"
+            },
+            {
+              "name": "不定期"
+            },
+            {
+              "name": "月更"
+            }
+          ]
+        },
+        {
+          "name": "商业模式",
+          "type": "select",
+          "multiple": true,
+          "options": [
+            {
+              "name": "广告"
+            },
+            {
+              "name": "带货"
+            },
+            {
+              "name": "课程"
+            },
+            {
+              "name": "产品"
+            },
+            {
+              "name": "咨询"
+            }
+          ]
+        },
+        {
+          "name": "值得学习的地方",
+          "type": "text"
+        },
+        {
+          "name": "对标优先级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "P0"
+            },
+            {
+              "name": "P1"
+            },
+            {
+              "name": "P2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T03 爆款作品库",
+      "fields": [
+        {
+          "name": "作品标题",
+          "type": "text"
+        },
+        {
+          "name": "平台",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "小红书"
+            },
+            {
+              "name": "抖音"
+            },
+            {
+              "name": "B站"
+            },
+            {
+              "name": "公众号"
+            },
+            {
+              "name": "视频号"
+            },
+            {
+              "name": "知乎"
+            },
+            {
+              "name": "YouTube"
+            },
+            {
+              "name": "X"
+            },
+            {
+              "name": "TikTok"
+            },
+            {
+              "name": "其他"
+            }
+          ]
+        },
+        {
+          "name": "原作链接",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "封面",
+          "type": "attachment"
+        },
+        {
+          "name": "点赞量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "收藏量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "评论量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "采集日期",
+          "type": "datetime"
+        },
+        {
+          "name": "开头钩子",
+          "type": "text"
+        },
+        {
+          "name": "内容结构",
+          "type": "text"
+        },
+        {
+          "name": "可借鉴点",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "T04 原创选题库",
+      "fields": [
+        {
+          "name": "选题标题",
+          "type": "text"
+        },
+        {
+          "name": "选题编号",
+          "type": "text"
+        },
+        {
+          "name": "选题来源",
+          "type": "text"
+        },
+        {
+          "name": "所属赛道",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "AI工具推荐"
+            },
+            {
+              "name": "AI工具测评"
+            },
+            {
+              "name": "AI热点资讯"
+            },
+            {
+              "name": "AI编程开发"
+            },
+            {
+              "name": "AI科研提效"
+            },
+            {
+              "name": "AI创业副业"
+            },
+            {
+              "name": "AI创意挑战"
+            },
+            {
+              "name": "个人成长"
+            }
+          ]
+        },
+        {
+          "name": "参考作品",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "参考点赞量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "参考收藏量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "目标用户",
+          "type": "text"
+        },
+        {
+          "name": "用户痛点",
+          "type": "text"
+        },
+        {
+          "name": "我的创新点",
+          "type": "text"
+        },
+        {
+          "name": "制作难度",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "低"
+            },
+            {
+              "name": "中"
+            },
+            {
+              "name": "高"
+            }
+          ]
+        },
+        {
+          "name": "商业潜力",
+          "type": "number",
+          "style": {
+            "type": "rating",
+            "icon": "star",
+            "min": 1,
+            "max": 5
+          }
+        },
+        {
+          "name": "优先级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "P0"
+            },
+            {
+              "name": "P1"
+            },
+            {
+              "name": "P2"
+            }
+          ]
+        },
+        {
+          "name": "当前状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "待验证"
+            },
+            {
+              "name": "待制作"
+            },
+            {
+              "name": "已采用"
+            },
+            {
+              "name": "放弃"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T05 内容生产库",
+      "fields": [
+        {
+          "name": "内容名称",
+          "type": "text"
+        },
+        {
+          "name": "制作状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "待创作"
+            },
+            {
+              "name": "创作中"
+            },
+            {
+              "name": "待审核"
+            },
+            {
+              "name": "待发布"
+            },
+            {
+              "name": "已发布"
+            }
+          ]
+        },
+        {
+          "name": "形式",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "图文"
+            },
+            {
+              "name": "短视频"
+            },
+            {
+              "name": "长视频"
+            },
+            {
+              "name": "文章"
+            }
+          ]
+        },
+        {
+          "name": "文稿",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "素材链接",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "封面",
+          "type": "attachment"
+        },
+        {
+          "name": "截止日期",
+          "type": "datetime"
+        },
+        {
+          "name": "发布前检查",
+          "type": "checkbox"
+        },
+        {
+          "name": "作品编号",
+          "type": "text"
+        },
+        {
+          "name": "作品目录",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "核心母稿",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "目标平台",
+          "type": "select",
+          "multiple": true,
+          "options": [
+            {
+              "name": "小红书"
+            },
+            {
+              "name": "抖音"
+            },
+            {
+              "name": "B站"
+            },
+            {
+              "name": "公众号"
+            },
+            {
+              "name": "视频号"
+            },
+            {
+              "name": "知乎"
+            },
+            {
+              "name": "YouTube"
+            },
+            {
+              "name": "X"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T06 作品发布库",
+      "fields": [
+        {
+          "name": "作品名称",
+          "type": "text"
+        },
+        {
+          "name": "发布平台",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "小红书"
+            },
+            {
+              "name": "抖音"
+            },
+            {
+              "name": "B站"
+            },
+            {
+              "name": "公众号"
+            },
+            {
+              "name": "视频号"
+            },
+            {
+              "name": "知乎"
+            },
+            {
+              "name": "YouTube"
+            },
+            {
+              "name": "X"
+            },
+            {
+              "name": "TikTok"
+            },
+            {
+              "name": "其他"
+            }
+          ]
+        },
+        {
+          "name": "发布日期",
+          "type": "datetime"
+        },
+        {
+          "name": "发布状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "计划中"
+            },
+            {
+              "name": "已排期"
+            },
+            {
+              "name": "已发布"
+            },
+            {
+              "name": "已撤回"
+            }
+          ]
+        },
+        {
+          "name": "作品链接",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "发布标题",
+          "type": "text"
+        },
+        {
+          "name": "备注",
+          "type": "text"
+        },
+        {
+          "name": "版本编号",
+          "type": "text"
+        },
+        {
+          "name": "内容形式",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "图文"
+            },
+            {
+              "name": "短视频"
+            },
+            {
+              "name": "长视频"
+            },
+            {
+              "name": "文章"
+            },
+            {
+              "name": "问答"
+            },
+            {
+              "name": "帖文"
+            }
+          ]
+        },
+        {
+          "name": "平台文稿",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "制作进度",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "待制作"
+            },
+            {
+              "name": "创作中"
+            },
+            {
+              "name": "待审核"
+            },
+            {
+              "name": "待发布"
+            },
+            {
+              "name": "已发布"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T07 作品数据追踪",
+      "fields": [
+        {
+          "name": "作品名称",
+          "type": "text"
+        },
+        {
+          "name": "发布平台",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "小红书"
+            },
+            {
+              "name": "抖音"
+            },
+            {
+              "name": "B站"
+            },
+            {
+              "name": "公众号"
+            },
+            {
+              "name": "视频号"
+            },
+            {
+              "name": "知乎"
+            },
+            {
+              "name": "YouTube"
+            },
+            {
+              "name": "X"
+            },
+            {
+              "name": "TikTok"
+            },
+            {
+              "name": "其他"
+            }
+          ]
+        },
+        {
+          "name": "发布日期",
+          "type": "datetime"
+        },
+        {
+          "name": "数据观察时间",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "24小时"
+            },
+            {
+              "name": "72小时"
+            },
+            {
+              "name": "7天"
+            }
+          ]
+        },
+        {
+          "name": "采集时间",
+          "type": "datetime"
+        },
+        {
+          "name": "浏览量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "点赞量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "收藏量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "评论量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "分享量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "新增粉丝",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "制作耗时",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 2
+          }
+        },
+        {
+          "name": "实际收入",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 2
+          }
+        },
+        {
+          "name": "直接成本",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 2
+          }
+        },
+        {
+          "name": "复盘结论",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "T08 用户需求池",
+      "fields": [
+        {
+          "name": "需求描述",
+          "type": "text"
+        },
+        {
+          "name": "来源",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "评论区"
+            },
+            {
+              "name": "私信"
+            },
+            {
+              "name": "个人生活"
+            },
+            {
+              "name": "市场调研"
+            },
+            {
+              "name": "项目构想"
+            }
+          ]
+        },
+        {
+          "name": "原话",
+          "type": "text"
+        },
+        {
+          "name": "目标用户",
+          "type": "text"
+        },
+        {
+          "name": "证据链接",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "采集日期",
+          "type": "datetime"
+        },
+        {
+          "name": "验证状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "待验证"
+            },
+            {
+              "name": "已验证"
+            },
+            {
+              "name": "暂缓"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T09 AI项目库",
+      "fields": [
+        {
+          "name": "项目名称",
+          "type": "text"
+        },
+        {
+          "name": "项目编号",
+          "type": "text"
+        },
+        {
+          "name": "开发阶段",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "待验证"
+            },
+            {
+              "name": "待开发"
+            },
+            {
+              "name": "开发中"
+            },
+            {
+              "name": "测试中"
+            },
+            {
+              "name": "已上线"
+            },
+            {
+              "name": "暂停项目"
+            }
+          ]
+        },
+        {
+          "name": "最小可用功能",
+          "type": "text"
+        },
+        {
+          "name": "项目档案",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "GitHub",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "上线日期",
+          "type": "datetime"
+        },
+        {
+          "name": "反馈",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "T10 财务收支表",
+      "fields": [
+        {
+          "name": "收支项目",
+          "type": "text"
+        },
+        {
+          "name": "日期",
+          "type": "datetime"
+        },
+        {
+          "name": "类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "收入"
+            },
+            {
+              "name": "支出"
+            }
+          ]
+        },
+        {
+          "name": "分类",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "平台收益"
+            },
+            {
+              "name": "品牌合作"
+            },
+            {
+              "name": "数字产品"
+            },
+            {
+              "name": "独立开发"
+            },
+            {
+              "name": "AI会员"
+            },
+            {
+              "name": "API"
+            },
+            {
+              "name": "服务器"
+            },
+            {
+              "name": "设备"
+            },
+            {
+              "name": "其他"
+            }
+          ]
+        },
+        {
+          "name": "金额",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 2
+          }
+        },
+        {
+          "name": "合作方",
+          "type": "text"
+        },
+        {
+          "name": "合作进度",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "洽谈"
+            },
+            {
+              "name": "签约"
+            },
+            {
+              "name": "交付"
+            },
+            {
+              "name": "待收款"
+            },
+            {
+              "name": "已结清"
+            }
+          ]
+        },
+        {
+          "name": "凭证",
+          "type": "attachment"
+        },
+        {
+          "name": "备注",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "T11 平台账号管理",
+      "fields": [
+        {
+          "name": "账号标识",
+          "type": "text"
+        },
+        {
+          "name": "平台名称",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "小红书"
+            },
+            {
+              "name": "抖音"
+            },
+            {
+              "name": "B站"
+            },
+            {
+              "name": "公众号"
+            },
+            {
+              "name": "视频号"
+            },
+            {
+              "name": "知乎"
+            },
+            {
+              "name": "YouTube"
+            },
+            {
+              "name": "X"
+            },
+            {
+              "name": "TikTok"
+            },
+            {
+              "name": "其他"
+            }
+          ]
+        },
+        {
+          "name": "账号名称",
+          "type": "text"
+        },
+        {
+          "name": "账号主页",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "账号ID",
+          "type": "text"
+        },
+        {
+          "name": "账号定位",
+          "type": "text"
+        },
+        {
+          "name": "账号简介",
+          "type": "text"
+        },
+        {
+          "name": "注册日期",
+          "type": "datetime"
+        },
+        {
+          "name": "当前粉丝量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "目标粉丝量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "运营状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "待确认"
+            },
+            {
+              "name": "筹备中"
+            },
+            {
+              "name": "运营中"
+            },
+            {
+              "name": "暂停"
+            }
+          ]
+        },
+        {
+          "name": "创作者后台",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "商业化状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "未确认"
+            },
+            {
+              "name": "未开通"
+            },
+            {
+              "name": "已开通"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "T12 平台增长记录",
+      "fields": [
+        {
+          "name": "记录名称",
+          "type": "text"
+        },
+        {
+          "name": "日期",
+          "type": "datetime"
+        },
+        {
+          "name": "统计周期",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            {
+              "name": "日"
+            },
+            {
+              "name": "周"
+            },
+            {
+              "name": "月"
+            }
+          ]
+        },
+        {
+          "name": "总粉丝",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "新增粉丝",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "发布数量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "总浏览量",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 0
+          }
+        },
+        {
+          "name": "收入",
+          "type": "number",
+          "style": {
+            "type": "plain",
+            "precision": 2
+          }
+        },
+        {
+          "name": "数据来源",
+          "type": "text",
+          "style": {
+            "type": "url"
+          }
+        },
+        {
+          "name": "备注",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "source": "T01 AI工具库",
+      "target": "T04 原创选题库",
+      "name": "关联选题",
+      "reverse": "使用工具"
+    },
+    {
+      "source": "T02 对标博主库",
+      "target": "T03 爆款作品库",
+      "name": "关联爆款作品",
+      "reverse": "对标博主"
+    },
+    {
+      "source": "T03 爆款作品库",
+      "target": "T04 原创选题库",
+      "name": "衍生选题",
+      "reverse": "参考爆款"
+    },
+    {
+      "source": "T08 用户需求池",
+      "target": "T09 AI项目库",
+      "name": "关联项目",
+      "reverse": "需求来源"
+    },
+    {
+      "source": "T09 AI项目库",
+      "target": "T04 原创选题库",
+      "name": "衍生选题",
+      "reverse": "关联项目"
+    },
+    {
+      "source": "T04 原创选题库",
+      "target": "T05 内容生产库",
+      "name": "关联内容",
+      "reverse": "原创选题"
+    },
+    {
+      "source": "T05 内容生产库",
+      "target": "T06 作品发布库",
+      "name": "发布记录",
+      "reverse": "内容稿件"
+    },
+    {
+      "source": "T06 作品发布库",
+      "target": "T07 作品数据追踪",
+      "name": "数据快照",
+      "reverse": "发布记录"
+    },
+    {
+      "source": "T07 作品数据追踪",
+      "target": "T04 原创选题库",
+      "name": "复盘选题",
+      "reverse": "表现数据"
+    },
+    {
+      "source": "T06 作品发布库",
+      "target": "T10 财务收支表",
+      "name": "作品收支",
+      "reverse": "关联发布"
+    },
+    {
+      "source": "T09 AI项目库",
+      "target": "T10 财务收支表",
+      "name": "项目收支",
+      "reverse": "关联项目"
+    },
+    {
+      "source": "T06 作品发布库",
+      "target": "T11 平台账号管理",
+      "name": "发布账号",
+      "reverse": "发布记录"
+    },
+    {
+      "source": "T12 平台增长记录",
+      "target": "T11 平台账号管理",
+      "name": "平台账号",
+      "reverse": "增长记录"
+    }
+  ]
+}

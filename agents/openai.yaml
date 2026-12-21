@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书自媒体运营中心"
+  short_description: "用对话搭建飞书知识库，管理从选题、多平台创作到数据复盘的全过程"
+  default_prompt: "使用 $feishu-creator-hub，先了解我的账号方向、首发平台和目标知识库，检查现有结构后给出搭建方案。"
