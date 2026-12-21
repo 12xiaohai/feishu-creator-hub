@@ -2,20 +2,24 @@
 
 一个给个人创作者用的 Codex Skill。用自然语言在自己的飞书里搭建选题库、创作文档和发布日历，后续还可以让 Codex 根据作品链接和后台截图更新数据。
 
-**[下载 ZIP](https://github.com/12xiaohai/feishu-creator-hub/archive/refs/heads/main.zip)** · [连续对话示例](references/dialogue.md) · [创作操作手册](references/editorial.md)
+## 推荐安装方式｜直接把链接发给 Codex
 
-## 从第一篇笔记开始
+复制下面这句话发给 Codex，无需手动下载或解压。
 
-1. 下载 ZIP，放进 Codex 能访问的工作目录。
-2. 把下面这句话发给 Codex。
+```text
+请帮我安装这个 GitHub 仓库根目录里的 Codex Skill，安装名称为 feishu-creator-hub。先不要修改我的飞书。
+https://github.com/12xiaohai/feishu-creator-hub
+```
 
-> 请检查并安装 feishu-creator-hub-main.zip 里的 Skill，安装目录命名为 feishu-creator-hub。先不要修改我的飞书。
+## 第一次使用
 
-3. 安装后重新打开 Codex，新建会话，告诉它你的方向和目标平台。
+安装完成后，重新打开 Codex，新建会话。把下面的示例换成你的创作方向和目标平台。
 
 > 用 $feishu-creator-hub 帮我搭建一个职场效率账号的运营中心。先做小红书，之后再加 B 站。请检查飞书环境，列出我能使用的知识库，先给我看搭建方案。
 
 实际写入需要可运行命令的 Codex 环境、[飞书官方 CLI](https://github.com/larksuite/cli) 和你本人的授权。接入前也可以先设计目录和起草内容。
+
+[连续对话示例](references/dialogue.md) · [创作操作手册](references/editorial.md)
 
 ## 选一个合适的起点
 
@@ -53,4 +57,8 @@ POST-001｜用 AI 整理会议笔记
 
 安装 Skill 不会改动飞书。选择目标知识库后，按你的指令和账号权限执行操作。平台发布、自动抓取后台数据和定时提醒需要单独接入。请勿向公开仓库提交账号凭据、私人知识库链接或后台截图。
 
-手动安装见[开始使用](开始使用.md)。想先了解搭建细节，可以查看[实施与验收](references/build.md)、[知识库目录](references/wiki.json)和[数据表定义](references/base.json)。
+## 备用安装方式｜手动安装
+
+如果 Codex 无法访问 GitHub，可以[下载 ZIP](https://github.com/12xiaohai/feishu-creator-hub/archive/refs/heads/main.zip)，按[手动安装步骤](开始使用.md)完成安装。
+
+想先了解搭建细节，可以查看[实施与验收](references/build.md)、[知识库目录](references/wiki.json)和[数据表定义](references/base.json)。
